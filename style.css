@@ -1,0 +1,16 @@
+#social-media {
+    background: #2a2c2c;
+}
+
+.media_link {
+    padding: 1rem;
+    max-width: 15rem;
+    margin-left: 1rem;
+    border: 4px solid #2d0202;
+    background-color: #2d020276;
+    border-radius: 0.5rem;
+}
+ .media_link:hover {
+    background: #321e1e;
+    text-decoration: underline rgb(172, 145, 77);
+ }
